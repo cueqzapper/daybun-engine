@@ -1,0 +1,7 @@
+# Input script for the headless test (python dg.py native, see README)
+30 right+
+90 right-
+100 a
+130 b
+160 left+
+200 left-

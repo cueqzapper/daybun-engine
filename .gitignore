@@ -1,0 +1,14 @@
+# downloaded by `python dg.py setup`
+tools/
+third_party/lua-*/
+third_party/SDL2-*/
+third_party/stb/stb_image.h
+sysroot/
+# build output
+build/
+dist/
+*.bmp
+__pycache__/
+# game saves written next to a game
+examples/*/save.txt
+examples/*/resume.txt
